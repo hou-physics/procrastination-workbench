@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Procrastination Workbench</title>
+<meta name="description" content="Privacy policy of Procrastination Workbench: no data collection, data stays on your Mac.">
+<style>
+:root {
+  --bg: #f7f4ee; --ink: #1f1d1a; --ink2: #4a463f; --muted: #7a746a; --line: #e2ddd2; --mark: #f2c94c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1e1d1b; --ink: #ede9e1; --ink2: #c9c3b8; --muted: #9a9387; --line: #34322e; --mark: #e0b73e; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.logo {
+  width: 44px; height: 44px; border-radius: 10px; background: var(--ink); color: var(--bg);
+  display: grid; place-items: center; font: 700 26px/1 "Songti SC", "STSong", serif; position: relative; flex: none;
+}
+.logo::after { content: ""; position: absolute; right: 5px; bottom: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--mark); }
+h1 { font: 600 24px/1.3 "Songti SC", "STSong", Georgia, serif; margin: 0; }
+.sub { color: var(--muted); font-size: 14px; margin: 0; }
+nav { margin: 20px 0 8px; font-size: 14px; color: var(--muted); }
+nav a { color: var(--ink2); }
+h2 { font-size: 19px; margin: 44px 0 4px; padding-top: 20px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 26px 0 4px; }
+p, li { color: var(--ink2); }
+p { margin: 6px 0 12px; }
+ul { padding-left: 1.2em; }
+a { color: var(--ink); text-decoration-color: var(--mark); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.meta { color: var(--muted); font-size: 14px; }
+footer { margin-top: 56px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo" aria-hidden="true">拖</div>
+  <div>
+    <h1>Privacy Policy</h1>
+    <p class="sub">Procrastination Workbench</p>
+  </div>
+</header>
+<p class="meta">Effective date: 2026-12-02</p>
+<nav><a href="./">Support</a></nav>
+
+<section id="en" lang="en">
+
+<h3>No data collection</h3>
+<p>The app has no account. The developer does not receive, store or analyze any of your data, and the app uses no analytics, advertising or tracking.</p>
+
+<h3>Where your data is stored</h3>
+<p>Your tasks, logs, self-check results and settings are stored only on your Mac, in the app's own sandbox. You can export them as a JSON file at any time, or delete the app together with its data.</p>
+
+<h3>Model features (optional)</h3>
+<p>Only after you add your own API key for a model provider, and only when the model is used (pressing a model button, or getting past step 2 of the stuck flow), does the app send the fields needed for that request (for example a task name, the feelings you picked, a thought you wrote, or what you care about) directly to the provider you chose.</p>
+<p>Pressing "Check" in Settings asks the provider for its model list with your key and sends none of your content.</p>
+<p>The request uses your own key and account, does not pass through the developer, and is handled under that provider's privacy terms. Keys are stored in the macOS Keychain and are accessible only to this app. With a local model (Ollama, LM Studio), data does not leave your Mac.</p>
+
+<h3>System notifications (optional)</h3>
+<p>If you turn on reminders, macOS schedules them locally. No server is involved.</p>
+
+<h3>Children</h3>
+<p>The app is not directed at children under 13 and collects no data from anyone.</p>
+
+<h3>Changes</h3>
+<p>If this policy changes, the effective date above will be updated.</p>
+
+<h3>Contact</h3>
+<p>Questions about this policy: open an issue at <a href="https://github.com/hou-physics/procrastination-workbench/issues">github.com/hou-physics/procrastination-workbench/issues</a>.</p>
+</section>
+
+<footer>Procrastination Workbench</footer>
+</main>
+</body>
+</html>
